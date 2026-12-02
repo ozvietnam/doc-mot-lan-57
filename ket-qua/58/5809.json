@@ -1,0 +1,175 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "5809",
+    "nut": "bieu:5809",
+    "chuong": "58",
+    "ten": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+    "nguoiDoc": "gemini-4-neon-high",
+    "vanTayGoi": "166060570deccb94d615a4722559b20e84694fcef1299fc402787943fcd8818d",
+    "canCu": [
+      {
+        "idCau": "bieu:5809#1",
+        "trich": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+        "vanTay": "dd4c6294972ec92521764c99a058d7e970e43b912be46095d6831d76e90c8d33"
+      },
+      {
+        "idCau": "nhom:5809:ct:1#1",
+        "trich": "Nhóm này bao gồm vải dệt thoi (như đã định nghĩa ở Phần (I) (C) của Chú giải tổng quát Phần XI) làm từ các sợi trộn kim loại thuộc nhóm 56.05, và cả vải dệt thoi bằng sợi kim loại thuộc Phần XIV hoặc Phần XV, với điều kiện chúng là những loại vải dùng trong may mặc, trang trí nội thất hoặc các mục đích tương tự, chưa được nêu chi tiết hoặc ghi ở nơi khác, đặc biệt là thuộc các nhóm trước của Chương này.",
+        "vanTay": "8b85ccfc7c9ac9214e5647396f820eac7cd72e455f0fd3ca69123a320f5a08ff"
+      },
+      {
+        "idCau": "nhom:5809:ct:2#1",
+        "trich": "Các loại vải gồm có sợi kim loại hoặc sợi trộn kim loại cùng các loại sợi dệt khác được phân loại ở đây, miễn là sợi kim loại hoặc sợi trộn kim loại vượt quá khối lượng sợi dệt bất kỳ. ",
+        "vanTay": "d771817ea5cab0b79796bca7fdce6ac852a5c697d92de169cb55c89a446f6ccb"
+      },
+      {
+        "idCau": "nhom:5809:ct:3#1",
+        "trich": "Nhóm này loại trừ vải dệt thoi không dùng trong may mặc, trang trí hoặc các mục đích tương tự, ví dụ: dải vải sa lượt hoặc quần áo dệt bằng sắt, đồng, thép, nhôm các kim loại quý,... (các nhóm 71.15, 73.14, 74.19, 76.16...).",
+        "vanTay": "01c5b3b81737df4d138222f9878537f61472bcaa4bc02d5a150c0964fbae1fdf"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Vải dệt thoi từ sợi kim loại hoặc sợi trộn kim loại (nhóm 56.05) có khối lượng sợi kim loại/trộn kim loại vượt trội, sử dụng trong may mặc, trang trí nội thất hoặc mục đích tương tự, chưa được chi tiết ở nơi khác.",
+        "canCu": [
+          {
+            "idCau": "bieu:5809#1",
+            "trich": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "dd4c6294972ec92521764c99a058d7e970e43b912be46095d6831d76e90c8d33"
+          },
+          {
+            "idCau": "nhom:5809:ct:1#1",
+            "trich": "Nhóm này bao gồm vải dệt thoi (như đã định nghĩa ở Phần (I) (C) của Chú giải tổng quát Phần XI) làm từ các sợi trộn kim loại thuộc nhóm 56.05, và cả vải dệt thoi bằng sợi kim loại thuộc Phần XIV hoặc Phần XV, với điều kiện chúng là những loại vải dùng trong may mặc, trang trí nội thất hoặc các mục đích tương tự, chưa được nêu chi tiết hoặc ghi ở nơi khác, đặc biệt là thuộc các nhóm trước của Chương này.",
+            "vanTay": "8b85ccfc7c9ac9214e5647396f820eac7cd72e455f0fd3ca69123a320f5a08ff"
+          },
+          {
+            "idCau": "nhom:5809:ct:2#1",
+            "trich": "Các loại vải gồm có sợi kim loại hoặc sợi trộn kim loại cùng các loại sợi dệt khác được phân loại ở đây, miễn là sợi kim loại hoặc sợi trộn kim loại vượt quá khối lượng sợi dệt bất kỳ. ",
+            "vanTay": "d771817ea5cab0b79796bca7fdce6ac852a5c697d92de169cb55c89a446f6ccb"
+          },
+          {
+            "idCau": "nhom:5809:ct:3#1",
+            "trich": "Nhóm này loại trừ vải dệt thoi không dùng trong may mặc, trang trí hoặc các mục đích tương tự, ví dụ: dải vải sa lượt hoặc quần áo dệt bằng sắt, đồng, thép, nhôm các kim loại quý,... (các nhóm 71.15, 73.14, 74.19, 76.16...).",
+            "vanTay": "01c5b3b81737df4d138222f9878537f61472bcaa4bc02d5a150c0964fbae1fdf"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Vải dệt thoi bằng dây kim loại không dùng trong may mặc/trang trí (như lưới/vải lọc công nghiệp bằng sắt thép, đồng, nhôm, kim loại quý).",
+        "dich": "bieu:7314",
+        "canCu": [
+          {
+            "idCau": "nhom:5809:ct:3#1",
+            "trich": "Nhóm này loại trừ vải dệt thoi không dùng trong may mặc, trang trí hoặc các mục đích tương tự, ví dụ: dải vải sa lượt hoặc quần áo dệt bằng sắt, đồng, thép, nhôm các kim loại quý,... (các nhóm 71.15, 73.14, 74.19, 76.16...).",
+            "vanTay": "01c5b3b81737df4d138222f9878537f61472bcaa4bc02d5a150c0964fbae1fdf"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "CAU_TRUC_DET_DAC_BIET_58",
+        "moTa": "Nhóm 58.09 không chia phân nhóm con (chỉ có một dòng 5809.00.00).",
+        "canCu": [
+          {
+            "idCau": "bieu:58090000#1",
+            "trich": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "dd4c6294972ec92521764c99a058d7e970e43b912be46095d6831d76e90c8d33"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "loai": "DIEU_KIEN",
+      "trich": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+      "nut": "bieu:580900",
+      "nguon": "bieu:580900#1",
+      "kieu": "CO_KHONG",
+      "phu": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:5809:ct:1#1",
+      "cauHoi": "Có phải vải dệt thoi từ sợi kim loại hoặc sợi trộn kim loại (nhóm 56.05) dùng trang trí nội thất hoặc mục đích tương tự không?",
+      "ve": 0,
+      "id": "hs:bieu:580900:8201",
+      "vanTay": "dd4c6294972ec92521764c99a058d7e970e43b912be46095d6831d76e90c8d33",
+      "moNguonVanTay": "8b85ccfc7c9ac9214e5647396f820eac7cd72e455f0fd3ca69123a320f5a08ff"
+    },
+    {
+      "loai": "DIEU_KIEN",
+      "trich": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+      "nut": "bieu:58090000",
+      "nguon": "bieu:58090000#1",
+      "kieu": "CO_KHONG",
+      "phu": false,
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:5809:ct:1#1",
+      "cauHoi": "Có phải vải dệt thoi từ sợi kim loại hoặc sợi trộn kim loại thuộc nhóm 56.05 dùng trang trí nội thất hoặc mục đích tương tự không?",
+      "ve": 0,
+      "id": "hs:bieu:58090000:8201",
+      "vanTay": "dd4c6294972ec92521764c99a058d7e970e43b912be46095d6831d76e90c8d33",
+      "moNguonVanTay": "8b85ccfc7c9ac9214e5647396f820eac7cd72e455f0fd3ca69123a320f5a08ff"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:580900",
+      "maSo": "580900",
+      "cap": 6,
+      "ten": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:580900:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:580900#1",
+          "trich": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "dd4c6294972ec92521764c99a058d7e970e43b912be46095d6831d76e90c8d33"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:58090000",
+      "maSo": "58090000",
+      "cap": 8,
+      "ten": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Mọi điều kiện rẽ nhánh đều có căn cứ định nghĩa/hướng dẫn hoặc ngưỡng số rõ ràng, không còn điểm mơ hồ mở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:580900:8201",
+        "hs:bieu:58090000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:58090000#1",
+          "trich": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "dd4c6294972ec92521764c99a058d7e970e43b912be46095d6831d76e90c8d33"
+        },
+        {
+          "idCau": "bieu:580900#1",
+          "trich": "Vải dệt thoi từ sợi kim loại và vải dệt thoi từ sợi trộn kim loại thuộc nhóm 56.05, sử dụng để trang trí, như các loại vải trang trí nội thất hoặc cho các mục đích tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "dd4c6294972ec92521764c99a058d7e970e43b912be46095d6831d76e90c8d33"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}
